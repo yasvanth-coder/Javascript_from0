@@ -26,11 +26,12 @@
         -webkit-font-smoothing: antialiased;
       }
     </style>
-    <title>X clone</title>
+    <title>X sidebar</title>
   </head>
-  <body class="min-h-screen bg-black font-sans text-white">
-    <div class="flex min-h-screen">
-    <aside class="flex min-h-screen w-[294px] shrink-0 flex-col border-r border-neutral-800 px-3 py-2">
+  <body class="min-h-screen bg-black text-white">
+    <aside
+      class="flex min-h-screen w-[294px] flex-col border-r border-neutral-800 px-3 py-2"
+    >
       <a
         href="#"
         class="mb-2 flex h-14 w-14 items-center justify-center rounded-full hover:bg-neutral-900"
@@ -64,10 +65,22 @@
             ></path>
           </g>
           <g clip-path="url(#logo-slash)">
-            <rect fill="currentColor" height="200" width="200" x="20" y="20"></rect>
+            <rect
+              fill="currentColor"
+              height="200"
+              width="200"
+              x="20"
+              y="20"
+            ></rect>
           </g>
           <g clip-path="url(#logo-backslash)">
-            <rect fill="currentColor" height="200" width="200" x="20" y="20"></rect>
+            <rect
+              fill="currentColor"
+              height="200"
+              width="200"
+              x="20"
+              y="20"
+            ></rect>
           </g>
         </svg>
       </a>
@@ -80,42 +93,77 @@
         >
           <span class="relative">
             <span class="material-symbols-outlined text-[30px]">home</span>
-            <span class="absolute -right-1 -top-1 h-2 w-2 rounded-full bg-sky-500"></span>
+            <span
+              class="absolute -right-1 -top-1 h-2 w-2 rounded-full bg-sky-500"
+            ></span>
           </span>
           <span class="text-xl font-bold">Home</span>
         </a>
-        <a href="#" class="flex items-center gap-6 rounded-full px-3 py-1.5 hover:bg-neutral-900">
+        <a
+          href="#"
+          class="flex items-center gap-6 rounded-full px-3 py-1.5 hover:bg-neutral-900"
+        >
           <span class="material-symbols-outlined text-[30px]">search</span>
           <span class="text-xl font-bold">Explore</span>
         </a>
-        <a href="#" class="flex items-center gap-6 rounded-full px-3 py-1.5 hover:bg-neutral-900">
+        <a
+          href="#"
+          class="flex items-center gap-6 rounded-full px-3 py-1.5 hover:bg-neutral-900"
+        >
           <span class="relative">
-            <span class="material-symbols-outlined text-[30px]">notifications</span>
-            <span class="absolute -right-2 -top-2 flex h-5 min-w-5 items-center justify-center rounded-full bg-sky-500 px-1 text-xs">1</span>
+            <span class="material-symbols-outlined text-[30px]"
+              >notifications</span
+            >
+            <span
+              class="absolute -right-2 -top-2 flex h-5 min-w-5 items-center justify-center rounded-full bg-sky-500 px-1 text-xs"
+              >1</span
+            >
           </span>
           <span class="text-xl font-bold">Notifications</span>
         </a>
-        <a href="#" class="flex items-center gap-6 rounded-full px-3 py-1.5 hover:bg-neutral-900">
+        <a
+          href="#"
+          class="flex items-center gap-6 rounded-full px-3 py-1.5 hover:bg-neutral-900"
+        >
           <span class="material-symbols-outlined text-[30px]">person_add</span>
           <span class="text-xl font-bold">Follow</span>
         </a>
-        <a href="#" class="flex items-center gap-6 rounded-full px-3 py-1.5 hover:bg-neutral-900">
-          <span class="material-symbols-outlined text-[30px]">chat_bubble_outline</span>
+        <a
+          href="#"
+          class="flex items-center gap-6 rounded-full px-3 py-1.5 hover:bg-neutral-900"
+        >
+          <span class="material-symbols-outlined text-[30px]"
+            >chat_bubble_outline</span
+          >
           <span class="text-xl font-bold">Chat</span>
         </a>
-        <a href="#" class="flex items-center gap-6 rounded-full px-3 py-1.5 hover:bg-neutral-900">
+        <a
+          href="#"
+          class="flex items-center gap-6 rounded-full px-3 py-1.5 hover:bg-neutral-900"
+        >
           <span class="material-symbols-outlined text-[30px]">call</span>
           <span class="text-xl font-bold">Calls</span>
         </a>
-        <a href="#" class="flex items-center gap-6 rounded-full px-3 py-1.5 hover:bg-neutral-900">
-          <span class="material-symbols-outlined text-[30px]">auto_awesome</span>
+        <a
+          href="#"
+          class="flex items-center gap-6 rounded-full px-3 py-1.5 hover:bg-neutral-900"
+        >
+          <span class="material-symbols-outlined text-[30px]"
+            >auto_awesome</span
+          >
           <span class="text-xl font-bold">Grok</span>
         </a>
-        <a href="#" class="flex items-center gap-6 rounded-full px-3 py-1.5 hover:bg-neutral-900">
+        <a
+          href="#"
+          class="flex items-center gap-6 rounded-full px-3 py-1.5 hover:bg-neutral-900"
+        >
           <span class="material-symbols-outlined text-[30px]">person</span>
           <span class="text-xl font-bold">Profile</span>
         </a>
-        <a href="#" class="flex items-center gap-6 rounded-full px-3 py-1.5 hover:bg-neutral-900">
+        <a
+          href="#"
+          class="flex items-center gap-6 rounded-full px-3 py-1.5 hover:bg-neutral-900"
+        >
           <span class="material-symbols-outlined text-[30px]">more_horiz</span>
           <span class="text-xl font-bold">More</span>
         </a>
@@ -132,129 +180,17 @@
         type="button"
         class="mt-auto flex w-full items-center gap-3 rounded-full px-1 py-3 text-left hover:bg-neutral-900"
       >
-        <span class="material-symbols-outlined text-[48px] text-slate-400">account_circle</span>
+        <span class="material-symbols-outlined text-[48px] text-slate-400"
+          >account_circle</span
+        >
         <span class="min-w-0 flex-1">
           <span class="block truncate font-bold">B Yasvanth</span>
-          <span class="block truncate text-sm text-neutral-500">@BYasvanthOscl</span>
+          <span class="block truncate text-sm text-neutral-500"
+            >@BYasvanthOscl</span
+          >
         </span>
         <span class="material-symbols-outlined text-2xl">more_horiz</span>
       </button>
     </aside>
-
-    <main class="min-w-0 flex-1 border-r border-neutral-800 xl:max-w-[686px]">
-      <nav aria-label="Feed tabs" class="flex h-[66px] border-b border-neutral-800">
-        <a href="#" class="relative flex flex-1 items-center justify-center font-bold">
-          For you
-          <span class="absolute bottom-0 h-1 w-20 rounded-full bg-sky-500"></span>
-        </a>
-        <a href="#" class="flex flex-1 items-center justify-center text-neutral-500">Following</a>
-        <a href="#" class="hidden flex-1 items-center justify-center text-neutral-500 sm:flex">Tech</a>
-        <a href="#" class="hidden flex-1 items-center justify-center text-neutral-500 md:flex">AI</a>
-        <a href="#" class="hidden flex-1 items-center justify-center text-neutral-500 lg:flex">Software</a>
-        <button type="button" class="px-5 text-2xl" aria-label="Customize feed">+</button>
-      </nav>
-
-      <section aria-label="Create a post" class="border-b border-neutral-800 px-5 py-4">
-        <div class="flex gap-3">
-          <span class="material-symbols-outlined text-5xl text-slate-400">account_circle</span>
-          <div class="min-w-0 flex-1">
-            <p class="py-2 text-xl text-neutral-500">What's happening?</p>
-            <div class="mt-2 flex items-center justify-between">
-              <div class="flex items-center gap-4 text-sky-500">
-                <span class="material-symbols-outlined">image</span>
-                <span class="material-symbols-outlined">gif_box</span>
-                <span class="material-symbols-outlined">mood</span>
-                <span class="material-symbols-outlined">poll</span>
-                <span class="material-symbols-outlined">event</span>
-                <span class="material-symbols-outlined">location_on</span>
-              </div>
-              <button type="button" class="rounded-full bg-white px-5 py-2 font-bold text-black">Post</button>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <a href="#" class="block border-b border-neutral-800 py-4 text-center text-sky-500 hover:bg-neutral-950">
-        Show 28 posts
-      </a>
-
-      <article class="border-b border-neutral-800 px-5 py-4">
-        <div class="flex gap-3">
-          <span class="material-symbols-outlined text-4xl text-slate-400">account_circle</span>
-          <div class="min-w-0 flex-1">
-            <div class="flex items-center gap-1 text-neutral-500">
-              <span class="truncate font-bold text-white">imjustnewatai</span>
-              <span class="material-symbols-outlined text-base text-sky-500">verified</span>
-              <span class="truncate">@imjustnewatai · 19h</span>
-              <span class="material-symbols-outlined ml-auto">more_horiz</span>
-            </div>
-            <p>GPT-6.3 vs Fable 5.2 in chess, both on max reasoning</p>
-            <p class="mt-5">This match took over 3 hours to run.</p>
-            <div class="mt-4 overflow-hidden rounded-2xl border border-neutral-700 bg-[#182522] p-3">
-              <div class="mb-3 flex items-center gap-3">
-                <span class="material-symbols-outlined rounded bg-orange-400 p-2 text-3xl text-black">chess_knight</span>
-                <div>
-                  <p class="text-xl font-bold">Fable 5.2</p>
-                  <p class="text-xs font-bold tracking-widest text-orange-300">MAX REASONING</p>
-                </div>
-              </div>
-              <div aria-label="Chessboard" class="grid aspect-square grid-cols-8 overflow-hidden">
-                <div class="bg-[#eee9d5]"></div><div class="bg-[#66998e]"></div><div class="bg-[#eee9d5]"></div><div class="bg-[#66998e]"></div><div class="bg-[#eee9d5]"></div><div class="bg-[#66998e]"></div><div class="bg-[#eee9d5]"></div><div class="bg-[#66998e]"></div>
-                <div class="bg-[#66998e]"></div><div class="bg-[#eee9d5]"></div><div class="bg-[#66998e]"></div><div class="bg-[#eee9d5]"></div><div class="bg-[#66998e]"></div><div class="bg-[#eee9d5]"></div><div class="bg-[#66998e]"></div><div class="bg-[#eee9d5]"></div>
-                <div class="bg-[#eee9d5]"></div><div class="bg-[#66998e]"></div><div class="bg-[#eee9d5]"></div><div class="bg-[#66998e]"></div><div class="bg-[#eee9d5]"></div><div class="bg-[#66998e]"></div><div class="bg-[#eee9d5]"></div><div class="bg-[#66998e]"></div>
-                <div class="bg-[#66998e]"></div><div class="bg-[#eee9d5]"></div><div class="bg-[#66998e]"></div><div class="bg-[#eee9d5]"></div><div class="bg-[#66998e]"></div><div class="bg-[#eee9d5]"></div><div class="bg-[#66998e]"></div><div class="bg-[#eee9d5]"></div>
-                <div class="bg-[#eee9d5]"></div><div class="bg-[#66998e]"></div><div class="bg-[#eee9d5]"></div><div class="bg-[#66998e]"></div><div class="bg-[#eee9d5]"></div><div class="bg-[#66998e]"></div><div class="bg-[#eee9d5]"></div><div class="bg-[#66998e]"></div>
-                <div class="bg-[#66998e]"></div><div class="bg-[#eee9d5]"></div><div class="bg-[#66998e]"></div><div class="bg-[#eee9d5]"></div><div class="bg-[#66998e]"></div><div class="bg-[#eee9d5]"></div><div class="bg-[#66998e]"></div><div class="bg-[#eee9d5]"></div>
-                <div class="bg-[#eee9d5]"></div><div class="bg-[#66998e]"></div><div class="bg-[#eee9d5]"></div><div class="bg-[#66998e]"></div><div class="bg-[#eee9d5]"></div><div class="bg-[#66998e]"></div><div class="bg-[#eee9d5]"></div><div class="bg-[#66998e]"></div>
-                <div class="bg-[#66998e]"></div><div class="bg-[#eee9d5]"></div><div class="bg-[#66998e]"></div><div class="bg-[#eee9d5]"></div><div class="bg-[#66998e]"></div><div class="bg-[#eee9d5]"></div><div class="bg-[#66998e]"></div><div class="bg-[#eee9d5]"></div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </article>
-    </main>
-
-    <aside class="hidden w-[442px] shrink-0 px-7 py-3 xl:block">
-      <label class="flex h-12 items-center gap-3 rounded-full bg-neutral-900 px-5 text-neutral-500">
-        <span class="material-symbols-outlined">search</span>
-        <input
-          type="search"
-          placeholder="Search"
-          class="w-full bg-transparent text-white outline-none placeholder:text-neutral-500"
-        />
-      </label>
-
-      <section class="mt-5 rounded-2xl border border-neutral-800 p-6">
-        <h2 class="text-xl font-bold">Subscribe to Premium</h2>
-        <p class="mt-3">Get rid of ads, see your analytics, boost your replies and unlock 20+ features.</p>
-        <button type="button" class="mt-5 rounded-full bg-sky-500 px-5 py-2 font-bold">Subscribe</button>
-      </section>
-
-      <section class="mt-5 rounded-2xl border border-neutral-800 p-6">
-        <div class="flex items-center justify-between">
-          <h2 class="text-xl font-bold">Today’s News</h2>
-          <button type="button" aria-label="Dismiss news" class="material-symbols-outlined">close</button>
-        </div>
-        <article class="mt-6">
-          <h3 class="font-bold">OpenAI's GPT-6.3 Astra Analyzes Video and Audio for Heart Rates and...</h3>
-          <p class="text-sm text-neutral-500">Just now · News · 52 posts</p>
-        </article>
-        <article class="mt-6">
-          <h3 class="font-bold">Sam Altman's Flying Car AI Demo Sparks Data Theft Backlash</h3>
-          <p class="text-sm text-neutral-500">Just now · Other · 63 posts</p>
-        </article>
-        <article class="mt-6">
-          <h3 class="font-bold">xQc Masters Vibe Coding with AI and Motion Capture Streams</h3>
-          <p class="text-sm text-neutral-500">1d ago · Entertainment · 39.5K posts</p>
-        </article>
-      </section>
-
-      <section class="mt-5 rounded-2xl border border-neutral-800 p-6">
-        <h2 class="text-xl font-bold">What’s happening</h2>
-        <p class="mt-5 text-sm text-neutral-500">Sports · Trending</p>
-        <p class="font-bold">Cricket South Africa</p>
-      </section>
-    </aside>
-    </div>
   </body>
 </html>
