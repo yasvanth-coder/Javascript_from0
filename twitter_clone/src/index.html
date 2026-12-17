@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./output.css" rel="stylesheet" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,400,0,0&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      .material-symbols-outlined {
+        font-family: "Material Symbols Outlined";
+        font-weight: normal;
+        font-style: normal;
+        line-height: 1;
+        letter-spacing: normal;
+        text-transform: none;
+        white-space: nowrap;
+        word-wrap: normal;
+        direction: ltr;
+        font-feature-settings: "liga";
+        -webkit-font-feature-settings: "liga";
+        -webkit-font-smoothing: antialiased;
+      }
+    </style>
+    <title>X sidebar</title>
+  </head>
+  <body class="min-h-screen bg-black text-white">
+    <aside class="flex min-h-screen w-[294px] flex-col border-r border-neutral-800 px-3 py-2">
+      <a
+        href="#"
+        class="mb-2 flex h-14 w-14 items-center justify-center rounded-full hover:bg-neutral-900"
+        aria-label="X home"
+      >
+        <svg
+          aria-hidden="true"
+          class="h-8 w-8 text-black invert"
+          viewBox="0 0 240 240"
+        >
+          <defs>
+            <clipPath id="logo-slash">
+              <path
+                d="M211.207 25h-24.249l-61.813 71.962 11.127 15.277zM101.404 124.602 23.755 215h24.249l64.195-74.735z"
+              ></path>
+            </clipPath>
+            <clipPath id="logo-backslash">
+              <path
+                clip-rule="evenodd"
+                d="M216.211 215 85.957 25H24.833l130.331 190zM77.951 40.274l109.315 159.452h-24.173L53.778 40.274z"
+              ></path>
+            </clipPath>
+          </defs>
+          <g class="opacity-20" fill="currentColor">
+            <path
+              d="M211.207 25h-24.249l-61.813 71.962 11.127 15.277zM101.404 124.602 23.755 215h24.249l64.195-74.735z"
+            ></path>
+            <path
+              d="M216.211 215 85.957 25H24.833l130.331 190zM77.951 40.274l109.315 159.452h-24.173L53.778 40.274z"
+              fill-rule="evenodd"
+            ></path>
+          </g>
+          <g clip-path="url(#logo-slash)">
+            <rect fill="currentColor" height="200" width="200" x="20" y="20"></rect>
+          </g>
+          <g clip-path="url(#logo-backslash)">
+            <rect fill="currentColor" height="200" width="200" x="20" y="20"></rect>
+          </g>
+        </svg>
+      </a>
+
+      <nav aria-label="Main navigation" class="flex flex-col gap-1">
+        <a
+          href="#"
+          aria-current="page"
+          class="flex items-center gap-6 rounded-full px-3 py-1.5 hover:bg-neutral-900"
+        >
+          <span class="relative">
+            <span class="material-symbols-outlined text-[30px]">home</span>
+            <span class="absolute -right-1 -top-1 h-2 w-2 rounded-full bg-sky-500"></span>
+          </span>
+          <span class="text-xl font-bold">Home</span>
+        </a>
+        <a href="#" class="flex items-center gap-6 rounded-full px-3 py-1.5 hover:bg-neutral-900">
+          <span class="material-symbols-outlined text-[30px]">search</span>
+          <span class="text-xl font-bold">Explore</span>
+        </a>
+        <a href="#" class="flex items-center gap-6 rounded-full px-3 py-1.5 hover:bg-neutral-900">
+          <span class="relative">
+            <span class="material-symbols-outlined text-[30px]">notifications</span>
+            <span class="absolute -right-2 -top-2 flex h-5 min-w-5 items-center justify-center rounded-full bg-sky-500 px-1 text-xs">1</span>
+          </span>
+          <span class="text-xl font-bold">Notifications</span>
+        </a>
+        <a href="#" class="flex items-center gap-6 rounded-full px-3 py-1.5 hover:bg-neutral-900">
+          <span class="material-symbols-outlined text-[30px]">person_add</span>
+          <span class="text-xl font-bold">Follow</span>
+        </a>
+        <a href="#" class="flex items-center gap-6 rounded-full px-3 py-1.5 hover:bg-neutral-900">
+          <span class="material-symbols-outlined text-[30px]">chat_bubble_outline</span>
+          <span class="text-xl font-bold">Chat</span>
+        </a>
+        <a href="#" class="flex items-center gap-6 rounded-full px-3 py-1.5 hover:bg-neutral-900">
+          <span class="material-symbols-outlined text-[30px]">call</span>
+          <span class="text-xl font-bold">Calls</span>
+        </a>
+        <a href="#" class="flex items-center gap-6 rounded-full px-3 py-1.5 hover:bg-neutral-900">
+          <span class="material-symbols-outlined text-[30px]">auto_awesome</span>
+          <span class="text-xl font-bold">Grok</span>
+        </a>
+        <a href="#" class="flex items-center gap-6 rounded-full px-3 py-1.5 hover:bg-neutral-900">
+          <span class="material-symbols-outlined text-[30px]">person</span>
+          <span class="text-xl font-bold">Profile</span>
+        </a>
+        <a href="#" class="flex items-center gap-6 rounded-full px-3 py-1.5 hover:bg-neutral-900">
+          <span class="material-symbols-outlined text-[30px]">more_horiz</span>
+          <span class="text-xl font-bold">More</span>
+        </a>
+      </nav>
+
+      <button
+        type="button"
+        class="mt-2 h-14 w-full rounded-full bg-white text-xl font-bold text-black hover:bg-neutral-200"
+      >
+        Post
+      </button>
+
+      <button
+        type="button"
+        class="mt-auto flex w-full items-center gap-3 rounded-full px-1 py-3 text-left hover:bg-neutral-900"
+      >
+        <span class="material-symbols-outlined text-[48px] text-slate-400">account_circle</span>
+        <span class="min-w-0 flex-1">
+          <span class="block truncate font-bold">B Yasvanth</span>
+          <span class="block truncate text-sm text-neutral-500">@BYasvanthOscl</span>
+        </span>
+        <span class="material-symbols-outlined text-2xl">more_horiz</span>
+      </button>
+    </aside>
+  </body>
+</html>

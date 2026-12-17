@@ -1,7 +1,5 @@
 {
   "dependencies": {
-    "@tailwindcss/cli": "^4.3.3",
-    "@tailwindcss/vite": "^4.3.3",
     "ejs": "^6.0.1",
     "express": "^5.2.1",
     "mongoose": "^9.10.1"
@@ -11,6 +9,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
+    "tailwind:build": "tailwindcss -c twitter_clone/tailwind.config.js -i twitter_clone/src/input.css -o twitter_clone/src/output.css",
+    "tailwind:watch": "tailwindcss -c twitter_clone/tailwind.config.js -i twitter_clone/src/input.css -o twitter_clone/src/output.css --watch",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
@@ -26,6 +26,6 @@
   },
   "homepage": "https://github.com/yasvanth-coder/Javascript_from0#readme",
   "devDependencies": {
-    "tailwindcss": "^4.3.3"
+    "tailwindcss": "^3.4.19"
   }
 }
