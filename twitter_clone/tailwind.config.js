@@ -1,8 +1,8 @@
 /** @type {import('tailwindcss').Config} */
-module.exports = {
-  content: ["./twitter_clone/src/**/*.{html,js}"],
+export default {
+  content: ["*html"],
   theme: {
     extend: {},
   },
   plugins: [],
-};
+}
